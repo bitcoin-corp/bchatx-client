@@ -9,7 +9,10 @@ import { apiBase } from './src/lib/server/api-base';
  */
 const API_BASE = apiBase();
 
-/** Media the extracted components reference by path. They are served by bChatX, not copied here. */
+/**
+ * Media the extracted components reference by path: bChatX's own static files (logos, banners), served by
+ * bChatX rather than copied here. A rewrite passes bChatX's response headers through unchanged.
+ */
 const PROXIED_MEDIA = '/:asset((?:apps|artechex|brand|feed-sources|fwuit|images|rooms|skins|videos)/.*|bchat-[a-z-]+\\.(?:png|jpg|svg)|apple-touch-icon\\.png|icon\\.svg)';
 
 const nextConfig: NextConfig = {
@@ -44,20 +47,15 @@ const nextConfig: NextConfig = {
         };
     },
     async headers() {
-        /** Proxied media is served from this origin: sandbox it, as the API proxy route does. */
-        const SANDBOX = "sandbox; default-src 'none'; img-src 'self' data: https:; media-src 'self' https:; style-src 'unsafe-inline'";
-        // Later rules override earlier ones for the same header, so the general page rule comes first.
+        // Not /api: the API proxy route sets its own, stricter (sandboxing) policy, and a rule here would override it.
         return [{
-            source: '/:path*',
+            source: '/((?!api/).*)',
             headers: [
                 { key: 'Content-Security-Policy', value: "object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'" },
                 { key: 'X-Content-Type-Options', value: 'nosniff' },
                 { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
                 { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
             ],
-        }, {
-            source: PROXIED_MEDIA,
-            headers: [{ key: 'Content-Security-Policy', value: SANDBOX }],
         }];
     },
 };
