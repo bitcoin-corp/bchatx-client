@@ -1,0 +1,20 @@
+{
+  "name": "@bchatx/feed",
+  "version": "0.1.0",
+  "description": "Typed client for the bChatX public feed and public room read APIs. No dependencies.",
+  "license": "SEE LICENSE IN ../../LICENSE",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": ["src"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test src/client.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  }
+}

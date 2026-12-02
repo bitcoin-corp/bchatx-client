@@ -1,0 +1,26 @@
+{
+  "name": "@bchatx/ui",
+  "version": "0.1.0",
+  "description": "React components for bChatX public rooms, styled with Tailwind CSS v4.",
+  "license": "SEE LICENSE IN ../../LICENSE",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": ["src"],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@bchatx/feed": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": ">=19"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "react": "19.3.1",
+    "typescript": "^5"
+  }
+}

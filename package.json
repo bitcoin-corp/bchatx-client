@@ -1,0 +1,25 @@
+{
+  "name": "bchatx-client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source web client for bChatX: the public feed and public room view, run against the bChatX API.",
+  "license": "SEE LICENSE IN LICENSE",
+  "packageManager": "pnpm@10.18.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @bchatx/web dev",
+    "build": "pnpm --filter @bchatx/web build",
+    "start": "pnpm --filter @bchatx/web start",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @bchatx/feed test"
+  },
+  "pnpm": {
+    "overrides": {
+      "protobufjs": "^7.6.3",
+      "ws": "^8.23.0",
+      "sharp": "^0.35.5"
+    }
+  }
+}

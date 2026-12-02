@@ -1,0 +1,25 @@
+bchatx-client
+Copyright (c) 2026 The Bitcoin Corporation Ltd (company number 16735102)
+
+This product is licensed under the Open BSV License version 4 (see LICENSE).
+It may be used only on the Bitcoin SV blockchains, as defined in that licence.
+
+It includes or depends on third-party software, each under its own licence.
+The full list, generated from the dependency tree, is in THIRD_PARTY_LICENSES.
+Notable attributions:
+
+- Next.js and React (MIT) — Vercel, Inc. and Meta Platforms, Inc.
+- Tailwind CSS (MIT) — Tailwind Labs, Inc.
+- @bsv/sdk (Open BSV License v6), @bsv/wallet-toolbox and @bopen-io/templates
+  (Open BSV License v4) — BSV Blockchain Association.
+- @1sat/* packages and js-1sat-ord (MIT) — 1Sat Ordinals contributors.
+- @bwalletx/connect (MIT) — The Bitcoin Corporation Ltd.
+- @xenova/transformers (Apache-2.0) and onnxruntime-web (MIT) — used in the browser for
+  on-device image screening.
+- @google/model-viewer (Apache-2.0) — Google LLC.
+- lucide-react (ISC), react-icons (MIT), qrcode (MIT), hash-wasm (MIT).
+- caniuse-lite (CC-BY-4.0) — Alexis Deveria, caniuse.com (build-time data).
+- Fonts: Inter, Geist Mono and Space Grotesk (SIL Open Font License 1.1), fetched from
+  Google Fonts by next/font at build time.
+
+Trademarks: see TRADEMARKS.md. The licence covers the code, not the names or logos.

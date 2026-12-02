@@ -1,0 +1,293 @@
+THIRD-PARTY LICENSES — bchatx-client
+
+Generated from the installed production dependency tree with `pnpm licenses list --prod --json`
+(2 December 2026, on macOS arm64; the @img/sharp-* platform packages differ by OS). Each package keeps its own licence; the full texts are in each package in
+node_modules. Regenerate after changing dependencies.
+
+FLAGGED FOR REVIEW
+-------------------
+- LGPL-3.0-or-later: @img/sharp-libvips-* (prebuilt libvips, pulled in through `sharp` by Next.js and
+  @xenova/transformers for server-side image work). It is a separately installed shared library, not
+  linked into this project's code or the browser bundle, and this app sets `images.unoptimized`, so it is
+  not used at runtime. Redistributing it (for example in a container image) carries LGPL obligations.
+- Open BSV License (v4 and v6): @bsv/sdk, @bsv/wallet-toolbox, @bopen-io/templates. Not OSI-approved;
+  use is limited to the BSV blockchain. Consistent with this repository's own licence.
+- CC-BY-4.0: caniuse-lite (browser support data used at build time). Attribution: Alexis Deveria, caniuse.com.
+- Dual or alternative licences, permissive either way: expand-template (MIT OR WTFPL), rc (BSD-2-Clause OR MIT OR Apache-2.0).
+- No GPL or AGPL packages, and no package with an unknown licence after checking each package's licence file.
+
+SUMMARY
+-------
+ 193  MIT
+  19  ISC
+  18  BSD-3-Clause
+  15  Apache-2.0
+   2  Open BSV License v6 (LICENSE.txt in the package)
+   1  Open BSV License v4 (LICENSE.txt in the package)
+   1  Open BSV License v4 (license.md in the package)
+   1  LGPL-3.0-or-later
+   1  CC-BY-4.0
+   1  BSD-2-Clause
+   1  (MIT OR WTFPL)
+   1  Apache-2.0 (LICENSE.txt in the package)
+   1  (BSD-2-Clause OR MIT OR Apache-2.0)
+   1  0BSD
+
+PACKAGES
+--------
+@1sat/actions@0.0.192  —  MIT
+@1sat/client@0.0.46  —  MIT
+@1sat/templates@0.0.27  —  MIT
+@1sat/types@0.0.37  —  MIT
+@1sat/utils@0.0.30  —  MIT
+@1sat/wallet@0.0.98  —  MIT
+@bopen-io/templates@1.2.3  —  Open BSV License v4 (LICENSE.txt in the package)  —  https://github.com/b-open-io/ts-templates#readme
+@bsv/auth-express-middleware@2.4.0  —  Apache-2.0  —  https://github.com/bsv-blockchain/ts-stack/tree/main/packages/middleware/auth-express-middleware#readme
+@bsv/authsocket-client@2.1.11  —  Apache-2.0  —  https://github.com/bsv-blockchain/ts-stack/tree/main/packages/messaging/authsocket-client#readme
+@bsv/message-box-client@2.8.0  —  Apache-2.0  —  https://github.com/bsv-blockchain/ts-stack/tree/main/packages/messaging/message-box-client#readme
+@bsv/payment-express-middleware@2.2.0  —  Apache-2.0  —  https://github.com/bsv-blockchain/ts-stack/tree/main/packages/middleware/payment-express-middleware#readme
+@bsv/sdk@2.8.11  —  Open BSV License v6 (LICENSE.txt in the package)  —  https://github.com/bsv-blockchain/ts-stack/tree/main/packages/sdk#readme
+@bsv/sdk@4.2.1  —  Open BSV License v6 (LICENSE.txt in the package)  —  https://github.com/bsv-blockchain/ts-stack/tree/main/packages/sdk#readme
+@bsv/wallet-toolbox@2.4.3  —  Open BSV License v4 (license.md in the package)  —  https://github.com/bsv-blockchain/ts-stack/tree/main/packages/wallet/wallet-toolbox#readme
+@bwalletx/connect@0.9.2  —  MIT  —  https://bwalletx.com/sign-in-button
+@cto.af/wtf8@1.0.1  —  MIT  —  https://github.com/cto-af/wtf8#readme
+@google/model-viewer@4.1.0  —  Apache-2.0  —  https://github.com/google/model-viewer#readme
+@huggingface/jinja@0.2.2  —  MIT  —  https://github.com/huggingface/huggingface.js#readme
+@img/colour@1.1.0  —  MIT  —  https://github.com/lovell/colour#readme
+@img/sharp-darwin-arm64@0.35.6  —  Apache-2.0  —  https://sharp.pixelplumbing.com
+@img/sharp-libvips-darwin-arm64@1.3.5  —  LGPL-3.0-or-later  —  https://sharp.pixelplumbing.com
+@lit-labs/ssr-dom-shim@1.6.0  —  BSD-3-Clause  —  https://github.com/lit/lit/tree/main/packages/labs/ssr-dom-shim
+@lit/reactive-element@2.1.2  —  BSD-3-Clause  —  https://lit.dev/
+@monogrid/gainmap-js@3.7.4  —  MIT  —  https://github.com/MONOGRID/gainmap-js#readme
+@msgpack/msgpack@3.1.3  —  ISC  —  https://msgpack.org/
+@next/env@16.4.6  —  MIT  —  https://github.com/vercel/next.js#readme
+@next/swc-darwin-arm64@16.4.6  —  MIT  —  https://github.com/vercel/next.js#readme
+@protobufjs/aspromise@1.1.2  —  BSD-3-Clause  —  https://github.com/dcodeIO/protobuf.js#readme
+@protobufjs/base64@1.1.2  —  BSD-3-Clause  —  https://github.com/dcodeIO/protobuf.js#readme
+@protobufjs/codegen@2.0.5  —  BSD-3-Clause  —  https://github.com/dcodeIO/protobuf.js#readme
+@protobufjs/eventemitter@1.1.1  —  BSD-3-Clause  —  https://github.com/dcodeIO/protobuf.js#readme
+@protobufjs/fetch@1.1.1  —  BSD-3-Clause  —  https://github.com/dcodeIO/protobuf.js#readme
+@protobufjs/float@1.0.2  —  BSD-3-Clause  —  https://github.com/dcodeIO/protobuf.js#readme
+@protobufjs/path@1.1.2  —  BSD-3-Clause  —  https://github.com/dcodeIO/protobuf.js#readme
+@protobufjs/pool@1.1.0  —  BSD-3-Clause  —  https://github.com/dcodeIO/protobuf.js#readme
+@protobufjs/utf8@1.1.2  —  BSD-3-Clause  —  https://github.com/protobufjs/protobuf.js#readme
+@socket.io/component-emitter@3.1.2  —  MIT  —  https://github.com/socketio/emitter#readme
+@swc/helpers@0.5.23  —  Apache-2.0  —  https://swc.rs
+@types/body-parser@2.2.0  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/body-parser
+@types/connect@3.4.38  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/connect
+@types/express@5.0.6  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/express
+@types/express-serve-static-core@5.1.3  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/express-serve-static-core
+@types/http-errors@2.0.5  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/http-errors
+@types/node@20.19.43  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node
+@types/qs@6.15.1  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/qs
+@types/range-parser@1.2.7  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/range-parser
+@types/send@1.2.1  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/send
+@types/serve-static@2.2.0  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/serve-static
+@types/trusted-types@2.0.7  —  MIT  —  https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/trusted-types
+@xenova/transformers@2.17.2  —  Apache-2.0  —  https://github.com/xenova/transformers.js#readme
+accepts@2.0.0  —  MIT  —  https://github.com/jshttp/accepts#readme
+ansi-regex@5.0.1  —  MIT  —  https://github.com/chalk/ansi-regex#readme
+ansi-styles@4.3.0  —  MIT  —  https://github.com/chalk/ansi-styles#readme
+aws-ssl-profiles@1.1.2  —  MIT  —  https://github.com/mysqljs/aws-ssl-profiles#readme
+base64-js@1.5.1  —  MIT  —  https://github.com/beatgammit/base64-js
+baseline-browser-mapping@2.11.41  —  Apache-2.0  —  https://github.com/web-platform-dx/baseline-browser-mapping#readme
+better-sqlite3@12.11.1  —  MIT  —  http://github.com/WiseLibs/better-sqlite3
+bindings@1.5.0  —  MIT  —  https://github.com/TooTallNate/node-bindings
+bl@4.1.0  —  MIT  —  https://github.com/rvagg/bl
+body-parser@2.4.0  —  MIT  —  https://github.com/expressjs/body-parser#readme
+buffer@5.7.1  —  MIT  —  https://github.com/feross/buffer
+bytes@3.1.2  —  MIT  —  https://github.com/visionmedia/bytes.js#readme
+call-bind-apply-helpers@1.0.2  —  MIT  —  https://github.com/ljharb/call-bind-apply-helpers#readme
+call-bound@1.0.4  —  MIT  —  https://github.com/ljharb/call-bound#readme
+camelcase@5.3.1  —  MIT  —  https://github.com/sindresorhus/camelcase#readme
+caniuse-lite@1.0.30001829  —  CC-BY-4.0  —  https://github.com/browserslist/caniuse-lite#readme
+cbor2@2.4.2  —  MIT  —  https://github.com/hildjj/cbor2
+chownr@1.1.4  —  ISC  —  https://github.com/isaacs/chownr#readme
+client-only@0.0.1  —  MIT  —  https://reactjs.org/
+cliui@6.0.0  —  ISC  —  https://github.com/yargs/cliui#readme
+color-convert@2.0.1  —  MIT  —  https://github.com/Qix-/color-convert#readme
+color-name@1.1.4  —  MIT  —  https://github.com/colorjs/color-name
+colorette@2.0.19  —  MIT  —  https://github.com/jorgebucaran/colorette#readme
+commander@10.0.1  —  MIT  —  https://github.com/tj/commander.js#readme
+content-disposition@2.0.1  —  MIT  —  https://github.com/jshttp/content-disposition#readme
+content-type@2.1.0  —  MIT  —  https://github.com/jshttp/content-type#readme
+cookie@0.7.2  —  MIT  —  https://github.com/jshttp/cookie#readme
+cookie-signature@1.2.2  —  MIT  —  https://github.com/visionmedia/node-cookie-signature#readme
+debug@4.3.4  —  MIT  —  https://github.com/debug-js/debug#readme
+debug@4.4.3  —  MIT  —  https://github.com/debug-js/debug#readme
+decamelize@1.2.0  —  MIT  —  https://github.com/sindresorhus/decamelize#readme
+decompress-response@6.0.0  —  MIT  —  https://github.com/sindresorhus/decompress-response#readme
+deep-extend@0.6.0  —  MIT  —  https://github.com/unclechu/node-deep-extend
+depd@2.0.0  —  MIT  —  https://github.com/dougwilson/nodejs-depd#readme
+detect-libc@2.1.2  —  Apache-2.0  —  https://github.com/lovell/detect-libc#readme
+dijkstrajs@1.0.3  —  MIT  —  https://github.com/tcort/dijkstrajs
+dotenv@17.4.2  —  BSD-2-Clause  —  https://github.com/motdotla/dotenv#readme
+dunder-proto@1.0.1  —  MIT  —  https://github.com/es-shims/dunder-proto#readme
+ee-first@1.1.1  —  MIT  —  https://github.com/jonathanong/ee-first#readme
+emoji-regex@8.0.0  —  MIT  —  https://mths.be/emoji-regex
+encodeurl@2.0.3  —  MIT  —  https://github.com/pillarjs/encodeurl#readme
+end-of-stream@1.4.5  —  MIT  —  https://github.com/mafintosh/end-of-stream
+engine.io-client@6.6.8  —  MIT  —  https://github.com/socketio/socket.io/tree/main/packages/engine.io-client#readme
+engine.io-parser@5.2.3  —  MIT  —  https://github.com/socketio/socket.io/tree/main/packages/engine.io-parser#readme
+es-define-property@1.0.1  —  MIT  —  https://github.com/ljharb/es-define-property#readme
+es-errors@1.3.0  —  MIT  —  https://github.com/ljharb/es-errors#readme
+es-object-atoms@1.1.2  —  MIT  —  https://github.com/ljharb/es-object-atoms#readme
+escalade@3.2.0  —  MIT  —  https://github.com/lukeed/escalade#readme
+escape-html@1.0.3  —  MIT  —  https://github.com/component/escape-html#readme
+esm@3.2.25  —  MIT  —  https://github.com/standard-things/esm#readme
+etag@1.8.1  —  MIT  —  https://github.com/jshttp/etag#readme
+expand-template@2.0.3  —  (MIT OR WTFPL)  —  https://github.com/ralphtheninja/expand-template
+express@5.3.0  —  MIT  —  https://expressjs.com/
+fflate@0.8.3  —  MIT  —  https://101arrowz.github.io/fflate
+file-uri-to-path@1.0.0  —  MIT  —  https://github.com/TooTallNate/file-uri-to-path
+finalhandler@2.1.1  —  MIT  —  https://github.com/pillarjs/finalhandler#readme
+find-up@4.1.0  —  MIT  —  https://github.com/sindresorhus/find-up#readme
+flatbuffers@1.12.0  —  Apache-2.0 (LICENSE.txt in the package)  —  https://google.github.io/flatbuffers/
+forwarded@0.2.0  —  MIT  —  https://github.com/jshttp/forwarded#readme
+fresh@2.0.0  —  MIT  —  https://github.com/jshttp/fresh#readme
+fs-constants@1.0.0  —  MIT  —  https://github.com/mafintosh/fs-constants
+function-bind@1.1.2  —  MIT  —  https://github.com/Raynos/function-bind
+generate-function@2.3.1  —  MIT  —  https://github.com/mafintosh/generate-function
+get-caller-file@2.0.5  —  ISC  —  https://github.com/stefanpenner/get-caller-file#readme
+get-intrinsic@1.3.0  —  MIT  —  https://github.com/ljharb/get-intrinsic#readme
+get-package-type@0.1.0  —  MIT  —  https://github.com/cfware/get-package-type#readme
+get-proto@1.0.1  —  MIT  —  https://github.com/ljharb/get-proto#readme
+getopts@2.3.0  —  MIT  —  https://github.com/jorgebucaran/getopts#readme
+github-from-package@0.0.0  —  MIT  —  https://github.com/substack/github-from-package
+gopd@1.2.0  —  MIT  —  https://github.com/ljharb/gopd#readme
+guid-typescript@1.0.9  —  ISC  —  https://github.com/NicolasDeveloper/guid-typescript#readme
+has-symbols@1.1.0  —  MIT  —  https://github.com/ljharb/has-symbols#readme
+hash-wasm@4.13.0  —  MIT  —  https://github.com/Daninet/hash-wasm#readme
+hasown@2.0.4  —  MIT  —  https://github.com/inspect-js/hasOwn#readme
+http-errors@2.0.1  —  MIT  —  https://github.com/jshttp/http-errors#readme
+iconv-lite@0.7.3  —  MIT  —  https://github.com/pillarjs/iconv-lite
+idb@8.0.4  —  ISC  —  https://github.com/jakearchibald/idb#readme
+ieee754@1.2.1  —  BSD-3-Clause  —  https://github.com/feross/ieee754#readme
+image-meta@0.2.2  —  MIT  —  https://github.com/unjs/image-meta#readme
+immediate@3.0.6  —  MIT  —  https://github.com/calvinmetcalf/immediate#readme
+inherits@2.0.4  —  ISC  —  https://github.com/isaacs/inherits#readme
+ini@1.3.8  —  ISC  —  https://github.com/isaacs/ini#readme
+interpret@2.2.0  —  MIT  —  https://github.com/gulpjs/interpret#readme
+ipaddr.js@1.9.1  —  MIT  —  https://github.com/whitequark/ipaddr.js#readme
+is-core-module@2.18.0  —  MIT  —  https://github.com/inspect-js/is-core-module
+is-fullwidth-code-point@3.0.0  —  MIT  —  https://github.com/sindresorhus/is-fullwidth-code-point#readme
+is-promise@2.2.2  —  MIT  —  https://github.com/then/is-promise#readme
+is-promise@4.0.0  —  MIT  —  https://github.com/then/is-promise#readme
+is-property@1.0.2  —  MIT  —  https://github.com/mikolalysenko/is-property#readme
+js-1sat-ord@0.1.91  —  MIT  —  https://github.com/BitcoinSchema/js-1sat-ord#readme
+knex@3.3.0  —  MIT  —  https://knexjs.org/
+lie@3.3.0  —  MIT  —  https://github.com/calvinmetcalf/lie#readme
+lit@3.3.3  —  BSD-3-Clause  —  https://lit.dev/
+lit-element@4.2.2  —  BSD-3-Clause  —  https://lit.dev/
+lit-html@3.3.3  —  BSD-3-Clause  —  https://lit.dev/
+locate-path@5.0.0  —  MIT  —  https://github.com/sindresorhus/locate-path#readme
+lodash@4.18.1  —  MIT  —  https://lodash.com/
+long@4.0.0  —  Apache-2.0  —  https://github.com/dcodeIO/long.js#readme
+long@5.3.2  —  Apache-2.0  —  https://github.com/dcodeIO/long.js#readme
+lru.min@1.1.5  —  MIT  —  https://github.com/wellwelwel/lru.min#readme
+lucide-react@0.563.0  —  ISC  —  https://lucide.dev
+math-intrinsics@1.1.0  —  MIT  —  https://github.com/es-shims/math-intrinsics#readme
+media-typer@1.1.1  —  MIT  —  https://github.com/jshttp/media-typer#readme
+merge-descriptors@2.0.0  —  MIT  —  https://github.com/sindresorhus/merge-descriptors#readme
+mime-db@1.54.0  —  MIT  —  https://github.com/jshttp/mime-db#readme
+mime-types@3.0.2  —  MIT  —  https://github.com/jshttp/mime-types#readme
+mimic-response@3.1.0  —  MIT  —  https://github.com/sindresorhus/mimic-response#readme
+minimist@1.2.8  —  MIT  —  https://github.com/minimistjs/minimist
+mkdirp-classic@0.5.3  —  MIT  —  https://github.com/mafintosh/mkdirp-classic
+ms@2.1.2  —  MIT  —  https://github.com/vercel/ms#readme
+ms@2.1.3  —  MIT  —  https://github.com/vercel/ms#readme
+mysql2@3.26.0  —  MIT  —  https://sidorares.github.io/node-mysql2/docs
+nanoid@3.3.20  —  MIT  —  https://github.com/ai/nanoid#readme
+napi-build-utils@2.0.0  —  MIT  —  https://github.com/inspiredware/napi-build-utils#readme
+negotiator@1.1.0  —  MIT  —  https://github.com/jshttp/negotiator#readme
+next@16.4.6  —  MIT  —  https://nextjs.org
+node-abi@3.104.0  —  MIT  —  https://github.com/electron/node-abi#readme
+object-inspect@1.14.0  —  MIT  —  https://github.com/inspect-js/object-inspect
+on-finished@2.4.2  —  MIT  —  https://github.com/jshttp/on-finished#readme
+once@1.4.0  —  ISC  —  https://github.com/isaacs/once#readme
+onnx-proto@4.0.4  —  MIT  —  https://github.com/chaosmail/onnx-proto#readme
+onnxruntime-common@1.14.0  —  MIT  —  https://github.com/Microsoft/onnxruntime#readme
+onnxruntime-node@1.14.0  —  MIT  —  https://github.com/Microsoft/onnxruntime#readme
+onnxruntime-web@1.14.0  —  MIT  —  https://github.com/Microsoft/onnxruntime#readme
+p-limit@2.3.0  —  MIT  —  https://github.com/sindresorhus/p-limit#readme
+p-locate@4.1.0  —  MIT  —  https://github.com/sindresorhus/p-locate#readme
+p-try@2.2.0  —  MIT  —  https://github.com/sindresorhus/p-try#readme
+parseurl@1.3.3  —  MIT  —  https://github.com/pillarjs/parseurl#readme
+path-exists@4.0.0  —  MIT  —  https://github.com/sindresorhus/path-exists#readme
+path-parse@1.0.7  —  MIT  —  https://github.com/jbgutierrez/path-parse#readme
+path-to-regexp@8.4.2  —  MIT  —  https://github.com/pillarjs/path-to-regexp#readme
+pg-connection-string@2.6.2  —  MIT  —  https://github.com/brianc/node-postgres/tree/master/packages/pg-connection-string
+picocolors@1.1.1  —  ISC  —  https://github.com/alexeyraspopov/picocolors#readme
+platform@1.3.6  —  MIT  —  https://github.com/bestiejs/platform.js#readme
+pngjs@5.0.0  —  MIT  —  https://github.com/lukeapage/pngjs
+postcss@8.5.23  —  MIT  —  https://postcss.org/
+prebuild-install@7.1.3  —  MIT  —  https://github.com/prebuild/prebuild-install
+promise-worker-transferable@1.0.4  —  Apache-2.0  —  https://github.com/terikon/promise-worker-transferable#readme
+protobufjs@7.6.6  —  BSD-3-Clause  —  https://protobufjs.github.io/protobuf.js/
+proxy-addr@2.0.8  —  MIT  —  https://github.com/jshttp/proxy-addr#readme
+pump@3.0.4  —  MIT  —  https://github.com/mafintosh/pump#readme
+qrcode@1.5.4  —  MIT  —  http://github.com/soldair/node-qrcode
+qrcode-generator@1.5.2  —  MIT  —  https://github.com/kazuhikoarase/qrcode-generator#readme
+qs@6.17.1  —  BSD-3-Clause  —  https://github.com/ljharb/qs
+range-parser@1.3.0  —  MIT  —  https://github.com/jshttp/range-parser#readme
+raw-body@3.0.2  —  MIT  —  https://github.com/stream-utils/raw-body#readme
+rc@1.2.8  —  (BSD-2-Clause OR MIT OR Apache-2.0)  —  https://github.com/dominictarr/rc#readme
+react@19.3.1  —  MIT  —  https://react.dev/
+react-dom@19.3.1  —  MIT  —  https://react.dev/
+react-icons@5.7.0  —  MIT  —  https://github.com/react-icons/react-icons#readme
+readable-stream@3.6.2  —  MIT  —  https://github.com/nodejs/readable-stream#readme
+rechoir@0.8.0  —  MIT  —  https://github.com/gulpjs/rechoir#readme
+require-directory@2.1.1  —  MIT  —  https://github.com/troygoode/node-require-directory/
+require-main-filename@2.0.0  —  ISC  —  https://github.com/yargs/require-main-filename#readme
+resolve@1.22.14  —  MIT  —  https://github.com/browserify/resolve#readme
+resolve-from@5.0.0  —  MIT  —  https://github.com/sindresorhus/resolve-from#readme
+router@2.3.0  —  MIT  —  https://github.com/pillarjs/router#readme
+safe-buffer@5.2.1  —  MIT  —  https://github.com/feross/safe-buffer
+safer-buffer@2.1.2  —  MIT  —  https://github.com/ChALkeR/safer-buffer#readme
+satoshi-token@0.0.7  —  MIT  —  https://github.com/b-open-io/satoshi-token#readme
+scheduler@0.28.0  —  MIT  —  https://react.dev/
+semver@7.8.6  —  ISC  —  https://github.com/npm/node-semver#readme
+send@1.2.1  —  MIT  —  https://github.com/pillarjs/send#readme
+serve-static@2.2.1  —  MIT  —  https://github.com/expressjs/serve-static#readme
+set-blocking@2.0.0  —  ISC  —  https://github.com/yargs/set-blocking#readme
+setprototypeof@1.2.0  —  ISC  —  https://github.com/wesleytodd/setprototypeof
+sharp@0.35.6  —  Apache-2.0  —  https://sharp.pixelplumbing.com
+side-channel@1.1.1  —  MIT  —  https://github.com/ljharb/side-channel#readme
+side-channel-list@1.0.1  —  MIT  —  https://github.com/ljharb/side-channel-list#readme
+side-channel-map@1.0.1  —  MIT  —  https://github.com/ljharb/side-channel-map#readme
+side-channel-weakmap@1.0.2  —  MIT  —  https://github.com/ljharb/side-channel-weakmap#readme
+sigma-protocol@0.1.10  —  MIT  —  https://github.com/opldotdev/sigma#readme
+simple-concat@1.0.1  —  MIT  —  https://github.com/feross/simple-concat
+simple-get@4.0.1  —  MIT  —  https://github.com/feross/simple-get
+socket.io-client@4.8.4  —  MIT  —  https://github.com/socketio/socket.io/tree/main/packages/socket.io-client#readme
+socket.io-parser@4.2.7  —  MIT  —  https://github.com/socketio/socket.io/tree/main/packages/socket.io-client#readme
+source-map-js@1.3.0  —  BSD-3-Clause  —  https://github.com/7rulnik/source-map-js
+sql-escaper@1.10.2  —  MIT  —  https://github.com/mysqljs/sql-escaper#readme
+statuses@2.0.2  —  MIT  —  https://github.com/jshttp/statuses#readme
+string-width@4.2.3  —  MIT  —  https://github.com/sindresorhus/string-width#readme
+string_decoder@1.4.0  —  MIT  —  https://github.com/nodejs/string_decoder
+strip-ansi@6.0.1  —  MIT  —  https://github.com/chalk/strip-ansi#readme
+strip-json-comments@2.0.1  —  MIT  —  https://github.com/sindresorhus/strip-json-comments#readme
+styled-jsx@5.1.6  —  MIT  —  https://github.com/vercel/styled-jsx#readme
+supports-preserve-symlinks-flag@1.0.0  —  MIT  —  https://github.com/inspect-js/node-supports-preserve-symlinks-flag#readme
+tar-fs@2.1.6  —  MIT  —  https://github.com/mafintosh/tar-fs
+tar-stream@2.2.0  —  MIT  —  https://github.com/mafintosh/tar-stream
+tarn@3.1.2  —  MIT  —  https://github.com/knex/tarn.js#readme
+three@0.172.0  —  MIT  —  https://threejs.org/
+tildify@2.0.0  —  MIT  —  https://github.com/sindresorhus/tildify#readme
+toidentifier@1.0.1  —  MIT  —  https://github.com/component/toidentifier#readme
+tslib@2.9.1  —  0BSD  —  https://www.typescriptlang.org/
+tunnel-agent@0.6.0  —  Apache-2.0  —  https://github.com/mikeal/tunnel-agent#readme
+type-is@2.1.0  —  MIT  —  https://github.com/jshttp/type-is#readme
+undici-types@6.21.0  —  MIT  —  https://undici.nodejs.org
+unpipe@1.0.0  —  MIT  —  https://github.com/stream-utils/unpipe#readme
+util-deprecate@1.0.2  —  MIT  —  https://github.com/TooTallNate/util-deprecate
+vary@1.1.2  —  MIT  —  https://github.com/jshttp/vary#readme
+which-module@2.0.1  —  ISC  —  https://github.com/nexdrew/which-module#readme
+wrap-ansi@6.2.0  —  MIT  —  https://github.com/chalk/wrap-ansi#readme
+wrappy@1.0.2  —  ISC  —  https://github.com/npm/wrappy
+ws@8.23.1  —  MIT  —  https://github.com/websockets/ws
+xmlhttprequest-ssl@2.1.2  —  MIT  —  https://github.com/mjwwit/node-XMLHttpRequest#readme
+y18n@4.0.3  —  ISC  —  https://github.com/yargs/y18n
+yargs@15.4.1  —  MIT  —  https://yargs.js.org/
+yargs-parser@18.1.3  —  ISC  —  https://github.com/yargs/yargs-parser#readme
