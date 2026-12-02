@@ -1,33 +1,13 @@
 import type { NextConfig } from 'next';
 
+import { apiBase } from './src/lib/server/api-base';
+
 /**
- * Where the bChatX API lives. Every `/api/...` request the browser makes to this app is proxied
- * there by the rewrite below, so the extracted components keep their relative URLs and the
- * browser never makes a cross-origin call.
- *
- * Only https origins are accepted, plus http://localhost / http://127.0.0.1 for local servers.
+ * Where the bChatX API lives. The browser only calls this app: /api/* is forwarded server-side by
+ * src/app/api/[...path]/route.ts (allow-listed paths, no cookies, sandboxed responses), and the
+ * static media paths below by a rewrite.
  */
-const DEFAULT_API_BASE = 'https://www.bchatx.com';
-
-function apiBase(): string {
-    const raw = (process.env.BCHATX_API_BASE || DEFAULT_API_BASE).trim().replace(/\/+$/, '');
-    let u: URL;
-    try { u = new URL(raw); } catch { throw new Error(`BCHATX_API_BASE is not a URL: ${raw}`); }
-    const local = u.hostname === 'localhost' || u.hostname === '127.0.0.1';
-    if (u.protocol !== 'https:' && !(local && u.protocol === 'http:')) {
-        throw new Error('BCHATX_API_BASE must be https:// (or http://localhost for a local server)');
-    }
-    if (u.pathname !== '/' || u.search || u.hash) throw new Error('BCHATX_API_BASE must be an origin, with no path');
-    return u.origin;
-}
-
 const API_BASE = apiBase();
-
-/**
- * The bChatX API areas this client calls. Only these are proxied, so a hosted copy of the client is not
- * a general relay into the rest of the bChatX API.
- */
-const PROXIED_API = '/api/:rest((?:feed|public|bavatar|og|tweet-video)/.*|bitsign/(?:auth|me|spaces|space-pages|unfurl|report)(?:/.*)?)';
 
 /** Media the extracted components reference by path. They are served by bChatX, not copied here. */
 const PROXIED_MEDIA = '/:asset((?:apps|artechex|brand|feed-sources|fwuit|images|rooms|skins|videos)/.*|bchat-[a-z-]+\\.(?:png|jpg|svg)|apple-touch-icon\\.png|icon\\.svg)';
@@ -59,18 +39,12 @@ const nextConfig: NextConfig = {
         return {
             beforeFiles: [],
             // afterFiles runs before dynamic routes, so the catch-all page never swallows these.
-            afterFiles: [
-                { source: PROXIED_API, destination: `${API_BASE}/api/:rest` },
-                { source: PROXIED_MEDIA, destination: `${API_BASE}/:asset` },
-            ],
+            afterFiles: [{ source: PROXIED_MEDIA, destination: `${API_BASE}/:asset` }],
             fallback: [],
         };
     },
     async headers() {
-        /**
-         * Proxied responses come from bChatX but are served from this origin. Sandbox them, so an HTML or
-         * SVG file opened directly can never run script as this site. <img>, <video> and fetch() are unaffected.
-         */
+        /** Proxied media is served from this origin: sandbox it, as the API proxy route does. */
         const SANDBOX = "sandbox; default-src 'none'; img-src 'self' data: https:; media-src 'self' https:; style-src 'unsafe-inline'";
         // Later rules override earlier ones for the same header, so the general page rule comes first.
         return [{
@@ -81,9 +55,6 @@ const nextConfig: NextConfig = {
                 { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
                 { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
             ],
-        }, {
-            source: '/api/:path*',
-            headers: [{ key: 'Content-Security-Policy', value: SANDBOX }],
         }, {
             source: PROXIED_MEDIA,
             headers: [{ key: 'Content-Security-Policy', value: SANDBOX }],

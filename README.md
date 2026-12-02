@@ -44,11 +44,13 @@ pnpm typecheck
 ## How it talks to bChatX
 
 The browser only ever calls this app. The app forwards the bChatX API paths it uses
-(`/api/feed/...`, `/api/public/...` and a few others, listed in `apps/web/next.config.ts`) to
-`BCHATX_API_BASE`, server to server. That means:
+(`/api/feed/...`, `/api/public/...` and a few others, listed in
+`apps/web/src/app/api/[...path]/route.ts`) to `BCHATX_API_BASE`, server to server. That means:
 
 - No cross-origin requests from the browser, so it works wherever you host it.
-- Responses forwarded from bChatX are served with a sandboxing Content-Security-Policy.
+- Other `/api` paths answer 404: a hosted copy is not a general relay into the bChatX API.
+- No cookies are forwarded in either direction.
+- API responses forwarded from bChatX are served with a sandboxing Content-Security-Policy.
 - Paths this client does not have (profiles, Spaces, the full chat) redirect to the same path
   on bChatX.
 - If you host it for many people, they share one IP address as far as bChatX's rate limits
